@@ -1,0 +1,6 @@
+name = "OeisA399993Disproof"
+version = "0.1.0"
+defaultTargets = ["OeisA399993Disproof"]
+
+[[lean_lib]]
+name = "OeisA399993Disproof"
